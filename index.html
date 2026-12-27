@@ -2,14 +2,16 @@
 <html lang="it">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js; style-src 'self'; font-src 'self'; img-src 'self' https://tile.openstreetmap.org; connect-src https://photon.komoot.io; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://artigiano-modiga.github.io/">
 <meta name="theme-color" content="#211912">
 <title>L'artigiano Modiga</title>
 <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
 <meta name="description" content="Constantin Modiga, mastro muratore a Pomezia (RM). Ristrutturazioni, colonne in mattoni, portici in legno e pavimenti in pietra.">
 <link rel="stylesheet" href="style.css?v=3"><script defer src="foto.js"></script><script defer src="app.js?v=3"></script>
+<link rel="stylesheet" href="zona.css?v=1">
+<script defer src="zona.js?v=1"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -70,14 +72,46 @@
 <div class="label">Galleria</div><h2>I <em>lavori</em></h2>
 <div id="filters" role="group" aria-label="Filtra i lavori"></div>
 <div id="grid"></div></section>
-<section class="block split" id="zona">
+<section class="block split" id="zona" aria-labelledby="zone-title">
 <div class="story reveal">
 <div class="label">Dove lavoro</div>
-<h2>Entro <em>30 km</em><br>da Pomezia</h2>
-<p>Parto da Pomezia, in provincia di Roma, e seguo lavori sul litorale, nei Castelli Romani e in parte di Roma. Il cerchio sulla mappa indica il raggio massimo di 30 km in linea d’aria dal centro di Pomezia.</p>
-<p>Se sei vicino al confine della zona, scrivimi la via e il comune. Ti confermo se posso venire per un sopralluogo.</p>
+<h2 id="zone-title">Entro <em>30 km</em><br>da Pomezia</h2>
+<p>Cerchi un muratore per casa tua? Cerca l’indirizzo del cantiere o tocca un punto sulla mappa. Vedrai subito se rientra nella mia zona di lavoro.</p>
+<form id="zone-form" role="search" aria-label="Verifica la zona di lavoro">
+<label for="zone-query">Via, numero civico e comune</label>
+<div class="zone-input">
+<input id="zone-query" type="search" required maxlength="160" placeholder="Es. Via Roma 10, Ardea" autocomplete="off" aria-describedby="zone-info">
+<button type="submit">Cerca</button>
 </div>
-<div class="map reveal"><img loading="lazy" decoding="async" src="zona.svg" width="820" height="680" alt="Mappa indicativa del raggio di 30 km da Pomezia. Comprende i centri di Ardea, Aprilia, Anzio, Ostia e Albano Laziale."></div>
+</form>
+<button type="button" id="zone-locate"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg>Usa la mia posizione</button>
+<div id="zone-feedback" role="status" aria-live="polite"></div>
+<div id="zone-options" hidden></div>
+<div id="zone-result" hidden>
+<div aria-live="polite" aria-atomic="true">
+<strong id="zone-outcome"></strong>
+<span id="zone-distance"></span>
+<span id="zone-place"></span>
+</div>
+<a id="zone-google" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
+</div>
+<p id="zone-info">Distanze in linea d’aria dal centro di Pomezia. Puoi anche incollare le coordinate da Google Maps (latitudine, longitudine). La ricerca invia l’indirizzo a Photon solo quando premi Cerca. Dati © <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap</a>.</p>
+</div>
+<div class="zone-visual reveal">
+<div class="zone-frame">
+<img id="zone-static" src="zona.svg" width="820" height="680" loading="lazy" alt="Mappa indicativa dei 30 km dal centro di Pomezia">
+<div id="zone-map" role="region" aria-label="Mappa interattiva di Pomezia. Usa le frecce per spostarti e Invio per verificare il centro della mappa." hidden></div>
+<div class="zone-tools" hidden>
+<button type="button" id="zone-reset">Mostra i 30 km</button>
+<div>
+<button type="button" id="zone-in" aria-label="Avvicina la mappa">+</button>
+<button type="button" id="zone-out" aria-label="Allontana la mappa">−</button>
+</div>
+</div>
+</div>
+<div id="zone-note" role="status"></div>
+<noscript>Attiva JavaScript per verificare un indirizzo sulla mappa.</noscript>
+</div>
 </section>
 </main>
 <footer class="block" id="contatti"><div class="label">Contatti</div><h2>Parliamo del tuo <em>progetto.</em></h2>
