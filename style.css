@@ -51,3 +51,7 @@ figure img{aspect-ratio:1/1;object-position:50% 20%}
 @media(max-width:600px){.photos img:first-child{object-position:center 0;top:66px;height:calc(100% - 66px);mask-image:linear-gradient(transparent,black 7%)}.intro{padding-top:180px}.photos:after{background:linear-gradient(#100903bb,transparent 23%,#170e07c7 42%,#140c05f5 85%)}}
 @media(min-width:601px) and (max-width:850px){.intro p{max-width:46vw}.photos:after{background:linear-gradient(90deg,#140c05db,transparent 92%),linear-gradient(#10090399,transparent 35%,#140c0599)}}
 @media(max-width:350px){.bar .prev{margin-left:0}.controls{gap:7px}.track{width:36px}}
+.privacy{border:0;color:#eddfce}
+.privacy summary{font:1rem dm;justify-content:flex-start;gap:12px;width:fit-content;min-height:44px}
+.privacy p{max-width:76ch;font-size:1rem}
+.privacy a{text-decoration:underline;text-underline-offset:3px}
