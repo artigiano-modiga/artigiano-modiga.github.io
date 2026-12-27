@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#211912">
+<title>L’Artigiano Modiga | Costruzioni e ristrutturazioni a Pomezia</title>
+<meta name="description" content="Constantin Modiga, mastro muratore a Pomezia (RM). Ristrutturazioni chiavi in mano, colonne in mattoni, portici in legno e pavimenti in pietra.">
+<link rel="stylesheet" href="style.css"><script defer src="foto.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="tel" viewBox="0 0 24 24"><path d="M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+</svg>
+<main>
+<section id="home" aria-label="Presentazione">
+<div class="photos"><img class="active" src="opera4.webp" alt="Constantin Modiga al lavoro su una colonna a spirale" fetchpriority="high"></div>
+<header>
+<a aria-label="L’Artigiano Modiga" class="brand" href="#home"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M4 54V29A26 26 0 0 1 56 29V54H45V29A15 15 0 0 0 15 29V54H4ZM4 29H15M45 29H56M4 37H15M45 37H56M4 45H15M45 45H56M6 19L16 23M54 19L44 23M12 10L20 18M48 10L40 18M23 4L26 15M37 4L34 15M21 54V31L30 44L39 31V54"/></svg><span>L’ARTIGIANO<b>MODIGA</b></span></a>
+<nav id="menu"><a href="#home">Home</a><a href="#artigiano">L’artigiano</a><a href="#servizi">Servizi</a><a href="#lavori">I lavori</a><a href="#contatti">Contatti</a></nav>
+<a class="phone" href="tel:+393286583586"><svg><use href="#tel"/></svg>328 658 3586</a>
+<button id="toggle" aria-expanded="false" aria-label="Menu" aria-controls="menu"><i></i><i></i></button>
+</header>
+<div class="intro">
+<div class="label">Mastro muratore <span>·</span> Pomezia (RM)</div>
+<h1>L’arte di<br><em>costruire.</em></h1>
+<p>Costruzioni e ristrutturazioni chiavi in mano. <br>Esperienza decennale e cura artigianale in ogni dettaglio.</p>
+<div class="buttons"><a href="tel:+393286583586"><svg><use href="#tel"/></svg>Chiamami</a><a href="mailto:constantinmodiga@gmail.com"><svg><use href="#mail"/></svg>Scrivimi</a></div>
+</div>
+<div class="bar"><a href="#artigiano" class="scroll"><i></i>Scorri</a>
+<div class="controls"><span id="current" aria-live="polite">01</span><div class="track"><div></div></div><span id="total">05</span>
+<button class="prev" aria-label="Immagine precedente"><svg><use href="#next"/></svg></button><button class="next" aria-label="Immagine successiva"><svg><use href="#next"/></svg></button></div></div>
+</section>
+<section class="block split" id="artigiano">
+<div class="story reveal"><div class="label">L’artigiano</div><h2>Constantin <em>Modiga</em></h2>
+<p>Sono un mastro muratore di Pomezia. Da dieci anni mi occupo di costruzioni e ristrutturazioni, dagli interni di casa agli spazi all’aperto.</p>
+<p>Per realizzare una colonna a spirale, a ogni fila ruoto i mattoni di pochi gradi, controllando l’allineamento. È così che una colonna quadrata prende movimento, un mattone alla volta.</p>
+</div><figure class="reveal"><img src="opera5.webp" alt="Constantin Modiga posa i mattoni con la cazzuola" loading="lazy"><figcaption>Pomezia (RM) · Lavorazione di una colonna a spirale</figcaption></figure>
+</section>
+<section class="block split" id="servizi">
+<div class="reveal"><div class="label">Servizi</div><h2>Le mie <em>lavorazioni</em></h2></div>
+<div class="rows reveal">
+<details open><summary>Ristrutturazioni chiavi in mano</summary><p>Rinnovo di appartamenti, pareti e controsoffitti in cartongesso, tinteggiatura e finiture interne.</p></details>
+<details><summary>Costruzioni e murature</summary><p>Murature in pietra, colonne in mattoni a vista, pilastri a spirale e scale esterne.</p></details>
+<details><summary>Portici e coperture</summary><p>Porticati, tettoie e gazebo in legno con sostegni in legno o muratura. Impermeabilizzazione con guaina bituminosa.</p></details>
+<details><summary>Pavimenti e rivestimenti</summary><p>Posa di piastrelle per gli interni, rivestimento di scale e pavimentazioni in pietra per cortili e vialetti.</p></details>
+</div></section>
+<section class="block" id="lavori">
+<div class="label">Galleria</div><h2>I <em>lavori</em></h2>
+<div id="filters" role="group" aria-label="Filtra i lavori"></div>
+<div id="grid"></div></section>
+</main>
+<footer class="block" id="contatti"><div class="label">Contatti</div><h2>Parliamo del tuo <em>progetto.</em></h2>
+<p>Chiamami o scrivimi per raccontarmi cosa vorresti realizzare.</p>
+<div class="buttons"><a href="tel:+393286583586"><svg><use href="#tel"/></svg>328 658 3586</a><a href="mailto:constantinmodiga@gmail.com"><svg><use href="#mail"/></svg>constantinmodiga@gmail.com</a></div>
+<div class="legal"><span>L’Artigiano Modiga</span><span><svg><use href="#pin"/></svg>Pomezia (RM)</span><span>P. IVA 13450851004</span></div></footer>
+<dialog aria-label="Galleria fotografica"><button class="close" aria-label="Chiudi">×</button><img alt=""><div class="caption" aria-live="polite"></div><div class="controls"><button class="prev" aria-label="Foto precedente"><svg><use href="#next"/></svg></button><button class="next" aria-label="Foto successiva"><svg><use href="#next"/></svg></button></div></dialog>
+</body></html>
