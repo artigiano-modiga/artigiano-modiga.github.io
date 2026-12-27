@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="680" viewBox="0 0 820 680" role="img" aria-labelledby="title description">
+<title id="title">Raggio di 30 km dal centro di Pomezia</title>
+<desc id="description">Carta schematica del litorale romano e dei Castelli Romani. Il cerchio copre parte di Roma e comprende i centri di Ostia, Ardea, Aprilia, Anzio e Albano Laziale.</desc>
+<defs>
+ <path id="terra" d="M-5 60 Q58 81 110 127 T174 178 L192 209 194 228 206 244 Q246 270 284 309 T357 382 L392 427 Q449 484 488 552 L503 578 517 579 Q540 551 594 578 T696 650 L736 692 H830 V-10 H-5Z"/>
+ <clipPath id="costa"><use href="#terra"/></clipPath>
+ <pattern id="vie" width="22" height="30" patternTransform="rotate(32)" patternUnits="userSpaceOnUse"><rect width="22" height="30" fill="#e1dfd7"/><path d="M0 0H22V30H0V0M0 12H22M12 12V30" stroke="#fff" stroke-width="2" fill="none"/></pattern>
+ <pattern id="campi" width="58" height="75" patternTransform="rotate(-37)" patternUnits="userSpaceOnUse"><path d="M0 0H58V75H0V0M0 45H58M22 0V45" fill="none" stroke="#d4dfca" stroke-width="2"/></pattern>
+ <g id="strade" stroke-linejoin="round" fill="none">
+ <path d="M387 -20L404 52 395 90 366 116 367 152 382 184 381 216 397 266 411 336 425 360 454 369 491 400 524 423 572 451 651 501 689 534 732 556 850 601"/>
+ <path d="M398 82L478 136 503 198 527 215 555 262 579 281 638 316 654 326 694 365 720 413 737 451 780 489 850 510"/>
+ <path d="M410 93L353 92 320 116 288 151 200 203 186 215M282 154L248 138 201 135 155 94 103 81 45 39 -5 33"/>
+ <path d="M392 117L351 155 305 184 273 225 233 252M400 95L421 159 433 185 454 242 441 275 417 316M420 355L443 398 451 426 469 447 506 484 519 542 515 570"/>
+ <path d="M382 195L349 219 329 278 346 323 362 372M355 383L393 341 421 334 471 316 512 271 553 260M459 240L504 211 553 185 590 170 631 99 697 71 747 16"/>
+ <path d="M413 88L507 124 550 148 628 150 722 194 745 189 840 208M600 -5L568 107 585 139 635 124 707 138 799 173 850 166"/>
+ <path d="M-10 77L94 111 157 160 194 213 233 251 294 310 362 378 409 435 455 489 511 571 549 559 622 575 703 649"/>
+ <path d="M514 540L534 472 525 420 573 408 609 377 654 321 703 308 743 270 834 257M305 186L374 198 420 190 489 192 532 158 519 101 482 30 434 6 385 4 329 23 291 68 288 127Z"/>
+ </g>
+</defs>
+<rect width="820" height="680" fill="#afd9ed"/>
+<use href="#terra" fill="#f3f2e9" stroke="#fbf4d8" stroke-width="6"/>
+<g clip-path="url(#costa)">
+ <path d="M-10 12L222 3 322 130 260 271 80 255ZM401 409L534 292 702 250 844 403 826 693 404 591Z" fill="url(#campi)"/>
+ <g fill="#c8e1be">
+ <path d="M1 51L14 0H260L257 44 230 75 174 59 141 82 128 117Z"/>
+ <path d="M268 275L305 205 337 212 330 253 359 294 349 358ZM454 314L471 222 500 248 490 300ZM535 250L512 213 565 156 601 159 618 188 658 173 687 206 671 256 692 295 638 304 626 277 590 293Z"/>
+ <path d="M648 0H830V106L774 91 752 110 701 82 653 103 666 53ZM740 231L820 193V339L779 326 731 369 705 335ZM481 500L552 489 565 531 517 545Z"/>
+ <path d="M267 138L309 70 282 41 322 9 391 47 371 106 337 99 305 136ZM227 184L242 135 198 152 173 191Z"/>
+ </g>
+ <g fill="url(#vie)">
+ <path d="M332 45L370 24 399 43 438 17 467 51 500 54 519 86 484 122 531 150 512 180 468 157 429 184 391 163 352 176 361 129 310 117 322 89 295 79Z"/>
+ <path d="M199 239L213 201 232 209 225 228 290 248 265 274 210 273ZM330 360L363 346 391 377 405 422 387 422ZM376 321L409 310 437 332 430 363 389 356ZM487 556L507 523 566 558 543 597 494 596Z"/>
+ <ellipse cx="517" cy="421" rx="32" ry="23"/><ellipse cx="646" cy="325" rx="26" ry="17"/>
+ <ellipse cx="552" cy="261" rx="34" ry="19"/><ellipse cx="453" cy="398" rx="22" ry="13"/>
+ <ellipse cx="556" cy="179" rx="29" ry="15"/>
+ </g>
+ <path d="M409 -6C370 56 441 21 397 74S417 119 380 155 321 182 298 202 262 183 239 217 217 229 199 246" fill="none" stroke="#9ccde7" stroke-width="5"/>
+ <use href="#strade" stroke="#ddd9cb" stroke-width="7"/>
+ <use href="#strade" stroke="#fff" stroke-width="4.5"/>
+ <path d="M221 208L272 160 329 146 356 103 375 91M511 129L550 65 579 -10M590 253L639 229 729 229 813 236M425 218L405 265 450 298 498 311 556 345 597 360 628 352M681 475L612 443 560 316 542 279M536 416L562 494 619 552 764 543M157 85L196 117 160 148M348 250L372 294 353 345M430 371L486 336 566 331 582 274" fill="none" stroke="#fff" stroke-width="2.6"/>
+ <path d="M191 212L293 149 322 114M322 114C275 29 374 -27 454 16S532 152 489 184 354 201 322 114ZM510 139L620 158 680 195 718 197 802 239 850 253M377 194L409 335 448 366 519 420 727 554" stroke="#f6ce83" stroke-width="4" fill="none"/>
+ <g fill="#8fcce6"><ellipse cx="557" cy="232" rx="12" ry="20" transform="rotate(-37 557 232)"/><ellipse cx="582" cy="259" rx="7" ry="10"/></g>
+</g>
+<circle cx="410" cy="340" r="294" fill="#dc8034" fill-opacity=".12" stroke="#b25623" stroke-width="3.5"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#48443d" stroke="#fffef8" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-weight="600" font-size="24">
+ <text x="398" y="98" font-size="38">Roma</text>
+ <text x="180" y="204">Fiumicino</text>
+ <text x="232" y="267">Ostia</text>
+ <text x="487" y="203">Ciampino</text>
+ <text x="590" y="161">Frascati</text>
+ <text x="583" y="288">Albano Laziale</text>
+ <text x="668" y="335">Velletri</text>
+ <text x="442" y="422">Ardea</text>
+ <text x="537" y="449">Aprilia</text>
+ <text x="510" y="587">Anzio</text>
+ <text x="276" y="395">Torvaianica</text>
+ <text x="729" y="571">Latina</text>
+</g>
+<g font-family="Georgia,serif" font-size="23" font-style="italic" fill="#396e90"><text x="44" y="487" transform="rotate(25 44 487)">Mar Tirreno</text></g>
+<g fill="#853818">
+ <circle cx="410" cy="340" r="17" opacity=".22"/>
+ <path d="M410 340C401 329 387 312 387 298A23 23 0 1 1 433 298C433 312 419 329 410 340Z" fill="#b55025" stroke="#fff" stroke-width="3"/>
+ <circle cx="410" cy="298" r="9" fill="#fff"/>
+ <rect x="334" y="351" width="152" height="41" rx="20.5"/>
+ <rect x="357" y="612" width="106" height="44" rx="22"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700">
+ <text x="410" y="380" font-size="28">Pomezia</text><text x="410" y="642" font-size="24">30 km</text>
+</g>
+</svg>

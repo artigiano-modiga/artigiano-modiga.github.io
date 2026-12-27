@@ -5,7 +5,7 @@ titles.forEach((title,i)=>{
  const card=document.createElement('button')
  card.dataset.category=categories[i]
  card.className='reveal'
- card.innerHTML='<span><img loading="lazy" src="'+src+'" alt=""></span>'
+ card.innerHTML='<span><img loading="lazy" src="'+src+'" alt=""><svg class="expand" aria-hidden="true"><use href="#expand"/></svg></span>'
  card.append(title)
  card.onclick=()=>{show(i);modal.showModal()}
  $('#grid').append(card)
@@ -111,6 +111,14 @@ function expand(open){menu.classList.toggle('open',open);toggle.setAttribute('ar
 toggle.onclick=()=>expand(!menu.classList.contains('open'))
 document.addEventListener('click',e=>{if(!toggle.contains(e.target))expand(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && menu.classList.contains('open')){expand(false);toggle.focus()}})
+document.querySelectorAll('.service button').forEach(button=>{
+  const description=document.getElementById(button.getAttribute('aria-controls'))
+  button.addEventListener('click',()=>{
+    const expanded=button.getAttribute('aria-expanded')==='true'
+    button.setAttribute('aria-expanded',String(!expanded))
+    description.setAttribute('aria-hidden',String(expanded))
+  })
+})
 const observer=new IntersectionObserver(items=>items.forEach(item=>{
  if(item.isIntersecting){item.target.classList.add('show');observer.unobserve(item.target)}
 }))
